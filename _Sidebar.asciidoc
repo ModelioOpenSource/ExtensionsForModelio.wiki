@@ -1,2 +1,2 @@
-**link:JavaDesigner[Java Designer Documentation]**
-**link:TogafArchitect[TogafArchitect Documentation]**
+**link:JavaDesigner[Java Designer]**
+**link:TogafArchitect[TogafArchitect]**

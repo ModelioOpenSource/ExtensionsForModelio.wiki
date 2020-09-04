@@ -1,0 +1,49 @@
+
+
+[[modelio-java-designer-main-features]]
+Modelio Java Designer main features
+-----------------------------------
+
+
+
+[[generating-java-files]]
+Generating Java files
+^^^^^^^^^^^^^^^^^^^^^
+
+Java code generation consists of producing Java files for a model’s classes, using the link:Javadesigner-_javadeveloper_generating_java_code_java_code_and_modeling_correspondence[correspondence between Java notions and modeling notions].
+
+Modelio Java Designer has a default strategy for generating parameter and attribute declarations. It converts UML types into Java 5 types, ensuring modern code generation, based on the Java collections framework. Other translations can be implemented easily, using the Modelio Java Designer link:Javadesigner-_javadeveloper_customizing_java_generation_customization_file[customization file].
+
+*_Note:_* Before actually generating, it may be necessary to specify that classes or packages are Java elements using link:Javadesigner-_javadeveloper_generating_java_code_stereo_types[stereotypes] or to annotate the model using link:Javadesigner-_javadeveloper_generating_java_code_tagged_value_types[tagged values] and link:Javadesigner-_javadeveloper_generating_java_code_note_types[notes].
+
+
+
+[[generating-documentation]]
+Generating documentation
+^^^^^^^^^^^^^^^^^^^^^^^^
+
+link:Javadesigner-_javadeveloper_java_doc_generation_overview[Java documentation generation] uses the link:Javadesigner-_javadeveloper_intro_gloss[JDK] javadoc tool to produce HTML files from the generated java files. This operation is therefore related to the generated java files. link:Javadesigner-_javadeveloper_java_doc_generation_java_doc_generation_note_types[Special notes], inserted during the modeling phase and taken into account during code generation, are then used.
+
+
+
+[[compiling-generated-files]]
+Compiling generated files
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The link:Javadesigner-_javadeveloper_ant_generation_gen_build_ant_file[compilation of generated files] consists of producing the class files from generated Java files. For this, Modelio Java Designer proposes the generation and execution of ANT files.
+
+
+
+[[reverse-engineering]]
+Reverse engineering
+^^^^^^^^^^^^^^^^^^^
+
+The reverse engineering operation consists of incorporating classes of existing libraries, especially the link:Javadesigner-_javadeveloper_intro_gloss[JDK], into a model. During the modeling phase, this allows you to:
+
+* specialize these classes
+* implement them
+* create associations towards them
+* create attributes that have one of these classes as their type
+* create methods parameters that have one of these classes as their type
+
+The reverse feature also allows you to reverse your developed code into a Modelio model.

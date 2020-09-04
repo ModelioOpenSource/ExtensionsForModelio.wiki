@@ -1,0 +1,100 @@
+
+
+[[modelio-java-designer-user-guide]]
+Modelio Java Designer User Guide
+--------------------------------
+
+
+
+[[introduction]]
+Introduction
+~~~~~~~~~~~~
+
+* *link:Javadesigner-_javadeveloper_intro_overview[Introducing Modelio Java Designer]*
+* *link:Javadesigner-_javadeveloper_intro_main_features[Modelio Java Designer main features]*
+* *link:Javadesigner-_javadeveloper_intro_java_designer_property_view[Java Designer property view]*
+* *link:Javadesigner-_javadeveloper_intro_using_model_components_with_java[Using model components with Modelio Java Designer]*
+* *link:Javadesigner-_javadeveloper_intro_managing_resources[Managing resources]*
+* *link:Javadesigner-_javadeveloper_intro_gloss[Glossary]*
+
+
+
+[[functionalities]]
+Functionalities
+~~~~~~~~~~~~~~~
+
+
+
+[[choosing-your-functional-mode]]
+Choosing your functional mode
++++++++++++++++++++++++++++++
+
+* *link:Javadesigner-_javadeveloper_choose_functional_mode_java_functioning_modes[Java functioning modes]*
+* *link:Javadesigner-_javadeveloper_choose_functional_mode_model_driven_mode[Model-driven mode]*
+* *link:Javadesigner-_javadeveloper_choose_functional_mode_round_trip_mode[Round-trip mode]*
+
+
+
+[[generating-java-code]]
+Generating Java code
+++++++++++++++++++++
+
+* *link:Javadesigner-_javadeveloper_generating_java_code_overview[Overview of Java code generation]*
+* *link:Javadesigner-_javadeveloper_generating_java_code_java_code_generation_functions[Java code generation functions]*
+* *link:Javadesigner-_javadeveloper_generating_java_code_tagged_value_types[Tagged value types for Java]*
+* *link:Javadesigner-_javadeveloper_generating_java_code_note_types[Note types for Java]*
+* *link:Javadesigner-_javadeveloper_generating_java_code_stereo_types[Stereotypes for Java]*
+* *link:Javadesigner-_javadeveloper_generating_java_code_java_code_and_modeling_correspondence[Java code and modeling correspondance]*
+
+
+
+[[java-documentation-generation]]
+Java documentation generation
++++++++++++++++++++++++++++++
+
+* *link:Javadesigner-_javadeveloper_java_doc_generation_overview[Overview of Java documentation generation]*
+* *link:Javadesigner-_javadeveloper_java_doc_generation_java_doc_generation_functions[Java documentation generation functions]*
+* *link:Javadesigner-_javadeveloper_java_doc_generation_java_doc_generation_note_types[Java documentation generation note types]*
+
+
+
+[[ant-generation]]
+ANT generation
+++++++++++++++
+
+* *link:Javadesigner-_javadeveloper_ant_generation_gen_build_ant_file[Generating and building from a compilation artifact]*
+* *link:Javadesigner-_javadeveloper_ant_generation_running_applications[Running applications from a compilation artifact]*
+* *link:Javadesigner-_javadeveloper_ant_generation_creating_targets[Creating targets]*
+
+
+
+[[java-reverse]]
+Java Reverse
+++++++++++++
+
+* *link:Javadesigner-_javadeveloper_java_reverse_overview_reverse[Overview of Java Reverse]*
+* *link:Javadesigner-_javadeveloper_java_reverse_functioning_reverse_tool[Functioning of the reverse tool]*
+* *link:Classpath_and_external_classes[Project classpath, types not found and external classes]*
+* *link:Javadesigner-_javadeveloper_java_reverse_launching_reverse_command[Launching the reverse command]*
+* *link:Javadesigner-_javadeveloper_java_reverse_three_reverse_levels[Three reverse levels]*
+* *link:Javadesigner-_javadeveloper_java_reverse_updating_model[Updating the UML model]*
+* *link:Javadesigner-_javadeveloper_java_reverse_restrictions_workarounds[Restrictions and workarounds]*
+
+
+
+[[java-automation]]
+Java automation
++++++++++++++++
+
+* *link:Javadesigner-_javadeveloper_java_automation_access_methods[Access methods]*
+* *link:Javadesigner-_javadeveloper_java_automation_interfaces[Interface implementation]*
+
+
+
+[[customizing-java-generation]]
+Customizing Java generation
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+* *link:Javadesigner-_javadeveloper_customizing_java_generation_overview[Overview of Java generation customization]*
+* *link:Javadesigner-_javadeveloper_customizing_java_generation_parameters[Modelio Java Designer parameters]*
+* *link:Javadesigner-_javadeveloper_customizing_java_generation_customization_file[Customization file]*

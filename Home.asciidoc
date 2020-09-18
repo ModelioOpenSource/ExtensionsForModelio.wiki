@@ -1,11 +1,18 @@
-link:JavaDesigner[Java Designer Documentation]
-----------------------------------------------
+=== Java Designer
 
-Modelio Java Designer generates a Java application from a Modelio model, and also manages the generation of its documentation. Modelio Java Designers automatic model completion features makes your modeling easier by managing accessors and implementing interfaces methods.During the modeling phase, a reverse feature is provided to enable you to use classes in existing libraries, especially the JDK (Java Development Kit).
-
-link:TogafArchitect[TogafArchitect Documentation]
--------------------------------------------------
-
-TOGAF is a framework for EA which provides a comprehensive approach to the design, planning, implementation, and governance of an enterprise information architecture. TOGAF is a registered trademark of The Open Group. TOGAF is a high level and holistic approach to design, which is typically modeled at four levels: Business, Application, Data, and Technology. As an open standard, TOGAF is widely adopted to support EA.
+Modelio Java Designer generates a Java application from a Modelio model, and also manages the generation of its documentation. +
+Modelio Java Designers automatic model completion features makes your modeling easier by managing accessors and implementing interfaces methods. +
+During the modeling phase, a reverse feature is provided to enable you to use classes in existing libraries, especially the JDK (Java Development Kit).
 
 
+=== SysML Architect
+
+Systems Modeling Language (SysML) is the first UML standard for system engineering proposed by Object Management Group (OMG) that aims at describing complex systems. +
+SYSML allows describing of the traceability requirements, and provides means to express the behavior and composition of the system blocks. This profile also provides system designers with parametric formalisms which are used to express analytical models based on equations.
+
+
+=== TogafArchitect
+
+TOGAF is a framework for EA which provides a comprehensive approach to the design, planning, implementation, and governance of an enterprise information architecture. +
+TOGAF is a registered trademark of The Open Group. TOGAF is a high level and holistic approach to design, which is typically modeled at four levels: Business, Application, Data, and Technology. +
+As an open standard, TOGAF is widely adopted to support EA.

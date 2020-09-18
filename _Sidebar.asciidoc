@@ -1,2 +1,1 @@
-**link:JavaDesigner[Java Designer]**
-**link:TogafArchitect[TogafArchitect]**
+link:Home[Home page]
